@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040">
+<rect x="0" y="0" width="1600" height="1040" rx="0" fill="#f8fafc" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1600" height="114" rx="0" fill="#15283d" stroke="none" stroke-width="1"/>
+<text x="62" y="55" text-anchor="start" font-family="DejaVu Sans" font-weight="700" font-size="37" fill="#ffffff">ЗАРЯ  /  ZARYA</text>
+<text x="63" y="88" text-anchor="start" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#a8d7e6">Подключение модулей  •  Module wiring</text>
+<text x="1535" y="50" text-anchor="end" font-family="DejaVu Sans" font-weight="700" font-size="20" fill="#a8d7e6">3.3 V LOGIC  /  100 kHz I²C</text>
+<text x="1535" y="84" text-anchor="end" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#dce7ed">Prototype  ·  GPIO names, not physical pin order</text>
+<rect x="55" y="148" width="465" height="750" rx="22" fill="#24463d" stroke="#12362b" stroke-width="2"/>
+<rect x="78" y="170" width="419" height="58" rx="9" fill="#184337" stroke="none" stroke-width="1"/>
+<text x="286" y="194" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="25" fill="#ffffff">ESP32-C3 Super Mini</text>
+<text x="286" y="216" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="15" fill="#bce6dc">Контроллер / Controller</text>
+<rect x="105" y="259" width="180" height="515" rx="18" fill="#122d28" stroke="#75b9a5" stroke-width="2"/>
+<rect x="126" y="272" width="138" height="86" rx="7" fill="#baaa79" stroke="#e8d6a3" stroke-width="2"/>
+<path d="M139 285 H250" fill="none" stroke="#766742" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M139 295 H250" fill="none" stroke="#766742" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M139 305 H250" fill="none" stroke="#766742" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M139 315 H250" fill="none" stroke="#766742" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M139 325 H250" fill="none" stroke="#766742" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M139 335 H250" fill="none" stroke="#766742" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="195" y="320" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="16" fill="#fbf2db">RF</text>
+<rect x="133" y="390" width="125" height="106" rx="6" fill="#25313b" stroke="#6c7783" stroke-width="2"/>
+<text x="195.5" y="448.0" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="15" fill="#e6edf5">ESP32-C3</text>
+<path d="M122 402 H133 M258 402 H269" fill="none" stroke="#dbc484" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M122 415 H133 M258 415 H269" fill="none" stroke="#dbc484" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M122 428 H133 M258 428 H269" fill="none" stroke="#dbc484" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M122 441 H133 M258 441 H269" fill="none" stroke="#dbc484" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M122 454 H133 M258 454 H269" fill="none" stroke="#dbc484" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M122 467 H133 M258 467 H269" fill="none" stroke="#dbc484" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M122 480 H133 M258 480 H269" fill="none" stroke="#dbc484" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="145" y="518" width="100" height="61" rx="6" fill="#25313b" stroke="#6c7783" stroke-width="2"/>
+<text x="195.0" y="553.5" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="15" fill="#e6edf5">3V3 REG</text>
+<rect x="148" y="708" width="94" height="51" rx="6" fill="#b6c5cd" stroke="#e5edf0" stroke-width="2"/>
+<rect x="159" y="719" width="72" height="25" rx="4" fill="#243946" stroke="none" stroke-width="1"/>
+<text x="195" y="796" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="17" fill="#d6f3e6">USB 5V</text>
+<text x="286" y="872" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#bce6dc">Схематичный вид / symbolic view</text>
+<rect x="1080" y="148" width="465" height="435" rx="20" fill="#26394f" stroke="#162638" stroke-width="2"/>
+<text x="1312" y="190" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="25" fill="#ffffff">GC9A01 (240 × 240)</text>
+<text x="1312" y="215" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#c7ddeb">Круглый LCD / round display</text>
+<circle cx="1400" cy="387" r="116" fill="#0d1724" stroke="#748ca0" stroke-width="11"/>
+<circle cx="1400" cy="387" r="100" fill="#102637" stroke="#467d92" stroke-width="2"/>
+<text x="1400" y="377" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="23" fill="#ffffff">23.4 °C</text>
+<text x="1400" y="412" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#97d6e1">GC9A01</text>
+<rect x="1080" y="620" width="465" height="278" rx="20" fill="#28536a" stroke="#183a4c" stroke-width="2"/>
+<text x="1312" y="658" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="25" fill="#ffffff">BMP280 + AHT20</text>
+<text x="1312" y="680" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="15" fill="#cae4ed">Комбинированный датчик / sensor</text>
+<rect x="1350" y="708" width="155" height="55" rx="6" fill="#25313b" stroke="#6c7783" stroke-width="2"/>
+<text x="1427.5" y="740.5" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="15" fill="#e6edf5">BMP280</text>
+<rect x="1350" y="781" width="155" height="55" rx="6" fill="#25313b" stroke="#6c7783" stroke-width="2"/>
+<text x="1427.5" y="813.5" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="15" fill="#e6edf5">AHT20</text>
+<path d="M520 260 H1080" fill="none" stroke="#e0a21f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="520" cy="260" r="7" fill="#e0a21f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="502" y="266" text-anchor="end" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">GPIO4</text>
+<circle cx="1080" cy="260" r="7" fill="#e0a21f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1098" y="266" text-anchor="start" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">SCK / SCL</text>
+<rect x="696" y="247" width="170" height="24" rx="5" fill="#f8fafc" stroke="none" stroke-width="1"/>
+<text x="781" y="265" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="16" fill="#24374b">SCK (SPI)</text>
+<path d="M520 300 H1080" fill="none" stroke="#7360c8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="520" cy="300" r="7" fill="#7360c8" stroke="#ffffff" stroke-width="1.5"/>
+<text x="502" y="306" text-anchor="end" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">GPIO6</text>
+<circle cx="1080" cy="300" r="7" fill="#7360c8" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1098" y="306" text-anchor="start" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">MOSI / SDA</text>
+<rect x="696" y="287" width="170" height="24" rx="5" fill="#f8fafc" stroke="none" stroke-width="1"/>
+<text x="781" y="305" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="16" fill="#24374b">MOSI (SPI)</text>
+<path d="M520 340 H1080" fill="none" stroke="#117dc4" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="520" cy="340" r="7" fill="#117dc4" stroke="#ffffff" stroke-width="1.5"/>
+<text x="502" y="346" text-anchor="end" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">GPIO3</text>
+<circle cx="1080" cy="340" r="7" fill="#117dc4" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1098" y="346" text-anchor="start" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">DC / D/C</text>
+<rect x="696" y="327" width="170" height="24" rx="5" fill="#f8fafc" stroke="none" stroke-width="1"/>
+<text x="781" y="345" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="16" fill="#24374b">DC (SPI)</text>
+<path d="M520 380 H1080" fill="none" stroke="#d44b99" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="520" cy="380" r="7" fill="#d44b99" stroke="#ffffff" stroke-width="1.5"/>
+<text x="502" y="386" text-anchor="end" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">GPIO5</text>
+<circle cx="1080" cy="380" r="7" fill="#d44b99" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1098" y="386" text-anchor="start" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">CS</text>
+<rect x="696" y="367" width="170" height="24" rx="5" fill="#f8fafc" stroke="none" stroke-width="1"/>
+<text x="781" y="385" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="16" fill="#24374b">CS (SPI)</text>
+<path d="M520 420 H1080" fill="none" stroke="#16a085" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="520" cy="420" r="7" fill="#16a085" stroke="#ffffff" stroke-width="1.5"/>
+<text x="502" y="426" text-anchor="end" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">GPIO2</text>
+<circle cx="1080" cy="420" r="7" fill="#16a085" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1098" y="426" text-anchor="start" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">RST / RES</text>
+<rect x="696" y="407" width="170" height="24" rx="5" fill="#f8fafc" stroke="none" stroke-width="1"/>
+<text x="781" y="425" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="16" fill="#24374b">RST (SPI)</text>
+<path d="M520 470 H1080" fill="none" stroke="#e64249" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M680 470 V720 H1080" fill="none" stroke="#e64249" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M520 510 H1080" fill="none" stroke="#f8fafc" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M520 510 H1080" fill="none" stroke="#202b3a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M755 510 V760 H1080" fill="none" stroke="#f8fafc" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M755 510 V760 H1080" fill="none" stroke="#202b3a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M700 720 H805" fill="none" stroke="#f8fafc" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M700 720 H805" fill="none" stroke="#e64249" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="680" cy="470" r="8" fill="#e64249" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="755" cy="510" r="8" fill="#202b3a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="520" cy="470" r="7" fill="#e64249" stroke="#ffffff" stroke-width="1.5"/>
+<text x="502" y="476" text-anchor="end" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">3V3</text>
+<circle cx="1080" cy="470" r="7" fill="#e64249" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1098" y="476" text-anchor="start" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">VCC</text>
+<circle cx="520" cy="510" r="7" fill="#202b3a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="502" y="516" text-anchor="end" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">GND</text>
+<circle cx="1080" cy="510" r="7" fill="#202b3a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1098" y="516" text-anchor="start" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">GND</text>
+<circle cx="1080" cy="720" r="7" fill="#e64249" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1098" y="726" text-anchor="start" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">VCC</text>
+<circle cx="1080" cy="760" r="7" fill="#202b3a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1098" y="766" text-anchor="start" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">GND</text>
+<circle cx="1080" cy="555" r="7" fill="#e64249" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1098" y="561" text-anchor="start" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">BL*</text>
+<path d="M1080 555 H990 V470" fill="none" stroke="#f8fafc" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1080 555 H990 V470" fill="none" stroke="#e64249" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 8"/>
+<circle cx="990" cy="470" r="6" fill="#e64249" stroke="#ffffff" stroke-width="1.5"/>
+<text x="975" y="547" text-anchor="end" font-family="DejaVu Sans" font-weight="700" font-size="15" fill="#b3383e">* optional</text>
+<path d="M520 810 H1080" fill="none" stroke="#0e8f99" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="520" cy="810" r="7" fill="#0e8f99" stroke="#ffffff" stroke-width="1.5"/>
+<text x="502" y="816" text-anchor="end" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">GPIO0*</text>
+<circle cx="1080" cy="810" r="7" fill="#0e8f99" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1098" y="816" text-anchor="start" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">SDA</text>
+<rect x="692" y="797" width="180" height="25" rx="5" fill="#f8fafc" stroke="none" stroke-width="1"/>
+<text x="782" y="815" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="16" fill="#24374b">SDA (I²C)*</text>
+<path d="M520 850 H1080" fill="none" stroke="#cf742c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="520" cy="850" r="7" fill="#cf742c" stroke="#ffffff" stroke-width="1.5"/>
+<text x="502" y="856" text-anchor="end" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">GPIO1*</text>
+<circle cx="1080" cy="850" r="7" fill="#cf742c" stroke="#ffffff" stroke-width="1.5"/>
+<text x="1098" y="856" text-anchor="start" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#eff6ff">SCL</text>
+<rect x="692" y="837" width="180" height="25" rx="5" fill="#f8fafc" stroke="none" stroke-width="1"/>
+<text x="782" y="855" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="16" fill="#24374b">SCL (I²C)*</text>
+<rect x="560" y="570" width="430" height="45" rx="8" fill="#eef4f5" stroke="#d6e2e9" stroke-width="1"/>
+<text x="775" y="590" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="17" fill="#284857">Общие 3V3 и GND / common rails</text>
+<text x="775" y="609" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="14" fill="#52677b">● = соединение / junction</text>
+<rect x="55" y="920" width="1490" height="95" rx="13" fill="#e8eff5" stroke="#d1dee9" stroke-width="1"/>
+<text x="80" y="943" text-anchor="start" font-family="DejaVu Sans" font-weight="700" font-size="17" fill="#24374b">* GPIO0/1 — предварительно, проверить плату. BL → 3V3 только если это допускает конкретный LCD-модуль; иначе по его документации.</text>
+<text x="80" y="966" text-anchor="start" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#42566e">* GPIO0/1 provisional. BL → 3.3 V only if supported by the actual display module; otherwise follow its documentation.</text>
+<text x="80" y="991" text-anchor="start" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#42566e">Проверить питание и подтяжки I²C к 3.3 V. Линии LCD SCL/SDA — SPI, не I²C. Физический порядок выводов и посадка не подтверждены.</text>
+</svg>
