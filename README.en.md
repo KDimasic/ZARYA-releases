@@ -1,0 +1,25 @@
+# ZARYA
+[Русский](README.md) · Indoor climate and weather monitor
+
+![Concept visualization](docs/oled/ZARYA_INTERIOR_CONCEPT.jpg)
+
+AI concept illustration, not a photograph of assembled devices.
+
+**Status:** 0.2.2-night all three targets passed software tests and compilation. Device-level tests are pending. Public binaries are withheld pending verified licensing/relink package. OTA is disabled; no automatic updates.
+
+| Profile | Hardware | Features |
+|---|---|---|
+| GC9A01 | ESP32-C3, round SPI 240×240, AHT20/BMP280 | Color diorama, display schedule |
+| OLED | ESP32-C3, SSD1306 I²C 128×64, AHT20/BMP280 | Landscape/portrait, carousel, weather icons |
+| Sensor | ESP32-C3, AHT20, optional BMP280 | Headless, initial USB Serial setup |
+
+[Round assembly PDF RU/EN](ASSEMBLY_RU_EN.pdf) · [Wiring](WIRING.svg) · [OLED guide (RU)](docs/oled/README.md) · [Sensor guide (RU)](docs/headless/README.md)
+
+[Round-only V0.1 wall mount guide](hardware/V0.1_wall_mount/README.md) · [STL and coupons](hardware/V0.1_wall_mount/STL)
+![Wall mount](hardware/V0.1_wall_mount/preview.jpg)
+
+Test a coupon first, verify load, fit and airflow. Do not mount above people or equipment. CAD verification is not a strength guarantee.
+
+![OLED render fixtures with synthetic values](docs/oled/OLED_FRAME_FIXTURES.png)
+
+Indoor readings from sensors, outdoor weather from Open-Meteo (model data, not physical outdoor measurements). Headless pressure unavailable without BMP280. Local authenticated web dashboard and outbound-only MQTT TLS. Never expose the HTTP service to the Internet. Confirm actual module pinout, 3.3V power and I²C pull-ups. First flashing is only for a separately identified spare PCB and a manually verified COM port. No stable release or cross-profile flashing.

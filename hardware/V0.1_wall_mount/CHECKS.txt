@@ -1,0 +1,39 @@
+ZARYA V0.1 Round WallMount V1 - digital geometry only, NOT load/strength/thermal certification
+fit_coupon_adapter.stl faces 1274 non-2-edge incidence 0 volume 2831.965 bbox [32. 39.  9.]
+fit_coupon_spacer.stl faces 776 non-2-edge incidence 0 volume 1478.157 bbox [23.6 42.5  2. ]
+fit_coupon_wall_plate.stl faces 1376 non-2-edge incidence 0 volume 3449.931 bbox [31.5 42.5 10.2]
+zarya_adapter.stl faces 1250 non-2-edge incidence 0 volume 3387.146 bbox [35.1 39.   9. ]
+zarya_rear.stl faces 5304 non-2-edge incidence 0 volume 7365.953 bbox [46.  67.   6.2]
+zarya_spacer.stl faces 776 non-2-edge incidence 0 volume 2294.157 bbox [33.2 42.5  2. ]
+zarya_wall_plate.stl faces 1400 non-2-edge incidence 0 volume 5316.331 bbox [41.1 42.5 10.2]
+
+CSG checks: source geometry, rigid kinematic model; two-dimensional contacts are allowed.
+zarya_check_adapter_rear_y0_x0_z0_d0.log zero-volume contact
+zarya_check_lower_spacer.log zero-volume contact
+zarya_check_plate_adapter_y-.35_x-.5_z0_d2.15.log zero-volume contact
+zarya_check_plate_adapter_y-.35_x0_z0_d0.log zero-volume contact
+zarya_check_plate_adapter_y.4_x.5_z0_d0.log zero-volume contact
+zarya_check_plate_adapter_y0_x-.5_z-.3_d0.log zero-volume contact
+zarya_check_plate_adapter_y0_x.5_z.3_d0.log zero-volume contact
+zarya_check_plate_adapter_y1_x-.5_z0_d2.15.log zero-volume contact
+zarya_check_plate_adapter_y2_x.5_z0_d2.15.log zero-volume contact
+zarya_check_plate_adapter_y4_x-.5_z0_d2.15.log empty
+zarya_check_plate_adapter_y6_x-.5_z0_d2.15.log empty
+zarya_check_plate_adapter_y8_x-.5_z0_d0.log empty
+zarya_check_plate_adapter_y9_x-.5_z0_d0.log empty
+zarya_check_plate_adapter_y9_x0_z4_d0.log empty
+zarya_check_plate_rear_only.log empty
+zarya_check_plate_rear_only_y0_x0_z0_d0.log empty
+zarya_check_sled.log zero-volume contact
+zarya_locked_uplift_expected_collision.log EXPECTED blocking overlap 3.919756 mm3
+Normal CSG tests: 17 zero-volume contacts: 10
+Imported combined-case CSG assertion preserved under diagnostics; replaced by source rear CSG + rigorous Z envelope below. It is not counted as a passed test.
+
+Analytical continuous clearance, nominal rigid geometry:
+Upper hook side travel ±0.5 (at limit contact), z travel ±0.3; bar-to-toe radial-direction residual 0.2 mm.
+Lifted approach +9 mm; gravity seated -0.35 mm; max tooth retreat over all piecewise lip crossings at worst x bias 2.1 mm; design release 2.15 mm.
+Minimum tooth lateral engagement across x play: 0.9 mm; lower lip stops lift after 0.6..0.95 mm in nominal position; upper hooks still overlap.
+Nominal beam-end displacement 3.723 mm; stop remaining 0.377 mm. Approx. rectangular small-deflection root strain 1.53 %; not FE nor fatigue qualification.
+zarya minimum projected gap above rear vent 1.5 mm; tab protrusion to side 2.8 mm; wall plate vs body rear separation 3.3 mm.
+Wall spacer 2 mm; rear case plane 13.5 mm from wall plate rear => nominal 15.5 mm from wall.
+Physical restrictions: tolerances of FDM, layer adhesion, screw/anchor strength, wall surface, creep, spring fatigue, actual cable/temperature and case mass MUST be tested. No mounting above people/fragile objects. Do not use with OLED case.

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660">
+<rect width="1200" height="660" fill="#f4f7f8"/>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#18373d}.title{font-size:32px;font-weight:bold}.label{font-size:23px;font-weight:bold}.pin{font-size:19px}.small{font-size:18px}.card{fill:#fff;stroke:#9ab4b6;stroke-width:2}.line{stroke-width:5;fill:none;stroke-linecap:round}</style>
+<text class="title" x="42" y="55">ZARYA OLED • общая шина I²C / shared bus</text>
+<text class="small" x="42" y="92">Логические GPIO, не физический порядок выводов. Обесточьте плату перед подключением.</text>
+<rect class="card" x="45" y="160" width="270" height="360" rx="20"/>
+<text class="label" x="65" y="196">ESP32-C3</text><text class="small" x="65" y="224">Super Mini</text>
+<text class="pin" x="65" y="270">3V3</text><text class="pin" x="65" y="328">GND</text><text class="pin" x="65" y="386">GPIO0 SDA</text><text class="pin" x="65" y="444">GPIO1 SCL</text>
+<circle cx="315" cy="264" r="7" fill="#d74b4b"/><circle cx="315" cy="322" r="7" fill="#313e47"/><circle cx="315" cy="380" r="7" fill="#219b7c"/><circle cx="315" cy="438" r="7" fill="#3379c6"/>
+<path class="line" stroke="#d74b4b" d="M315 264H375V130H1135"/>
+<path class="line" stroke="#313e47" d="M315 322H405V150H1135"/>
+<path class="line" stroke="#219b7c" d="M315 380H435V170H1135"/>
+<path class="line" stroke="#3379c6" d="M315 438H465V190H1135"/>
+<g>
+<rect class="card" x="505" y="248" width="320" height="173" rx="15"/><text class="label" x="526" y="285">SSD1306 OLED</text><text class="small" x="526" y="315">128×64 · I²C · 0x3C / 0x3D</text>
+<text class="pin" x="526" y="354">VCC</text><text class="pin" x="608" y="354">GND</text><text class="pin" x="686" y="354">SDA</text><text class="pin" x="760" y="354">SCL</text>
+<path class="line" stroke="#d74b4b" d="M545 130V248"/><path class="line" stroke="#313e47" d="M626 150V248"/><path class="line" stroke="#219b7c" d="M705 170V248"/><path class="line" stroke="#3379c6" d="M781 190V248"/>
+<text class="small" x="526" y="390">Confirm 3.3 V-compatible module</text></g>
+<g><rect class="card" x="850" y="248" width="285" height="173" rx="15"/><text class="label" x="870" y="285">BMP280 + AHT20</text><text class="small" x="870" y="315">0x76 / 0x77 · 0x38</text>
+<text class="pin" x="870" y="354">VCC</text><text class="pin" x="941" y="354">GND</text><text class="pin" x="1012" y="354">SDA</text><text class="pin" x="1080" y="354">SCL</text>
+<path class="line" stroke="#d74b4b" d="M886 130V248"/><path class="line" stroke="#313e47" d="M957 150V248"/><path class="line" stroke="#219b7c" d="M1028 170V248"/><path class="line" stroke="#3379c6" d="M1096 190V248"/>
+<text class="small" x="870" y="390">Датчики вдали от тепла MCU</text></g>
+<rect x="505" y="453" width="630" height="88" rx="12" fill="#e5eee9"/>
+<text class="small" x="525" y="486">Подтяжки SDA/SCL только к 3,3 В: проверить уже установленные.</text><text class="small" x="525" y="516">Use short wires; verify pull-up resistance and module pin labels.</text>
+<text class="small" x="42" y="608">OLED и датчики подключаются параллельно. GC9A01 остаётся отдельным SPI вариантом, не одновременно.</text>
+<text class="small" x="42" y="635">Prototype wiring only · no confirmed physical pin order · hardware test pending.</text>
+</svg>
