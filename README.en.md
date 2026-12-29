@@ -5,7 +5,7 @@
 
 AI concept illustration, not a photograph of assembled devices.
 
-**Status:** 0.2.9-night updates only the daylight winter forest color scene: muted green-brown snowless woodland and two fir trees; limited green accents in the snow-covered winter forest. All night scenes unchanged. Five builds, host/Chromium tests and independent exact relink passed. Physical verification pending. [Manual USB kits and pixel comparison](v0.2.9-night/README.md). OTA disabled. OLED and headless have no functional change; update optional.
+**Status:** 0.2.10-night adds a self-contained [browser tab icon](v0.2.10-night/favicon.svg) to every web page without external resources. The 0.2.9-night diorama and device functions remain unchanged. Five builds, host/Chromium tests and independent exact relink passed. Physical verification pending. [Manual USB kits](v0.2.10-night/README.md). OTA disabled. Updating for the icon is optional.
 
 | Profile | Hardware | Features |
 |---|---|---|
@@ -16,13 +16,13 @@ AI concept illustration, not a photograph of assembled devices.
 
 ## First boot after flashing (0.2.5–0.2.7-night)
 
-These steps also apply to 0.2.8–0.2.9-night. Sensor exposes Wi-Fi/MQTT directly on the main page.
+These steps also apply to 0.2.8–0.2.10-night. Sensor exposes Wi-Fi/MQTT directly on the main page.
 
 **Existing device:** use your previous web login/password and unique AP KEY; credentials are preserved with intact NVS. Do not erase Flash.
 
 1. Join **ZARYA-xxxxxx** using its unique physical **KEY** / display QR. Headless: USB Serial 115200 LF, command `pairing`; do not save logs containing KEY.
 2. Open **http://192.168.4.1** while connected to the device AP.
-3. Factory-new only: **web username `zarya`, factory web password `ZaryaSetup`**. Choose a new personal admin password in the same form (12–64 characters, three classes, not AP KEY). Factory password is not a Wi-Fi key, only local AP commissioning, five-minute window. For expiry, physical reboot of an uncommissioned unit or USB pairing.
+3. Factory-new only: use the initial web-login details provided to the owner. Choose a new personal admin password in the same form (12–64 characters, three classes, not AP KEY). Factory password is not a Wi-Fi key, only local AP commissioning, five-minute window. For expiry, physical reboot of an uncommissioned unit or USB pairing.
 4. After restart login with your new password. Settings → Wi-Fi (Sensor: directly on page) → Find Wi-Fi networks → select 2.4 GHz network → enter its password → Connect. Scanning does not reconnect automatically.
 5. Check actual readings, settings and MQTT if needed. Never expose local HTTP over the Internet.
 
@@ -43,14 +43,14 @@ Test a coupon first, verify load, fit and airflow. Do not mount above people or 
 
 Indoor readings from sensors; weather from Open-Meteo model data or explicitly selected external MQTT readings with freshness checks, no fabricated conditions. Headless pressure unavailable without BMP280. Local authenticated dashboard, MQTT TLS, opt-in external station inputs and display-only switch on display profiles; no arbitrary commands. Outgoing outdoor topics default off; Internet-only opt-in, outgoing numeric pressure hPa/mmHg; JSON state stays hPa. [Setup](v0.2.7-night/README.md). Never expose the HTTP service to the Internet. Confirm actual module pinout, 3.3V power and I²C pull-ups. First flashing is only for a separately identified spare PCB and a manually verified COM port. No stable release or cross-profile flashing.
 
-## Download 0.2.9-night
+## Download 0.2.10-night
 
-- [SSD1306 OLED standard GPIO0/1](v0.2.9-night/ssd1306/README.md), not legacy GPIO5/4.
-- [GC9A01 round](v0.2.9-night/gc9a01/README.md).
-- [Headless Sensor](v0.2.9-night/headless/README.md).
-- [Waveshare S3](v0.2.9-night/waveshare-s3/README.md) non-touch SKU26541 only.
+- [SSD1306 OLED standard GPIO0/1](v0.2.10-night/ssd1306/README.md), not legacy GPIO5/4.
+- [GC9A01 round](v0.2.10-night/gc9a01/README.md).
+- [Headless Sensor](v0.2.10-night/headless/README.md).
+- [Waveshare S3](v0.2.10-night/waveshare-s3/README.md) non-touch SKU26541 only.
 
-Admin Wi-Fi settings now show 2.4 GHz networks, signal and security. Choose SSID or enter manually; connecting requires separate explicit submission. Earlier [0.2.8-night](v0.2.8-night/README.md), [0.2.7-night](v0.2.7-night/README.md), [0.2.6-night](v0.2.6-night/README.md) and [0.2.2-night](v0.2.2-night/README.md) remain available.
+Admin Wi-Fi settings now show 2.4 GHz networks, signal and security. Choose SSID or enter manually; connecting requires separate explicit submission. Earlier [0.2.9-night (diorama comparison)](v0.2.9-night/README.md), [0.2.8-night](v0.2.8-night/README.md), [0.2.7-night](v0.2.7-night/README.md), [0.2.6-night](v0.2.6-night/README.md) and [0.2.2-night](v0.2.2-night/README.md) remain available.
 
 Manual serial kits only, no OTA. Back up locally and do not erase all; existing settings not guaranteed.
 
@@ -62,4 +62,4 @@ Manual serial kits only, no OTA. Back up locally and do not erase all; existing 
 
 [Fit-gauge CAD notes (RU)](hardware/Compact_Waveshare_LAB/README_RU.md) · [ZIP](hardware/Compact_Waveshare_LAB/ZARYA_Compact_Waveshare_LAB.zip). Preliminary geometry only, not a finished mount or a firmware compatibility claim. Measure real modules and validate retention before full printing.
 
-[Waveshare variant wiring and firmware status](docs/waveshare/README.md): external GC9A01 uses the current C3 build with backlight verification; the separate [S3 0.2.9-night profile](v0.2.9-night/waveshare-s3/README.md) is now available for manual serial testing with exact relink. No physical testing yet.
+[Waveshare variant wiring and firmware status](docs/waveshare/README.md): external GC9A01 uses the current C3 build with backlight verification; the separate [S3 0.2.10-night profile](v0.2.10-night/waveshare-s3/README.md) is now available for manual serial testing with exact relink. No physical testing yet.
