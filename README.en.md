@@ -14,6 +14,16 @@ AI concept illustration, not a photograph of assembled devices.
 | Sensor | ESP32-C3, AHT20, optional BMP280 | Headless, initial USB Serial setup |
 | Waveshare S3 | SKU26541, ESP32-S3-LCD-1.28 | Integrated GC9A01A, separate S3 image |
 
+## First boot after flashing (0.2.4-night)
+
+1. Wait for reboot and join **ZARYA-xxxxxx**. The device-specific **KEY** appears on the physical LCD for 25 seconds. Headless: connect USB Serial at 115200, LF, send `pairing`, and read the SSID and KEY; do not save logs containing the key.
+2. In that Wi-Fi network open **http://192.168.4.1**. Stay connected even if the phone reports no Internet.
+3. **Username: `zarya`** (lowercase). **Initial password: the individual KEY**. Use the existing password if already changed.
+4. Change the administrator password. Settings → Wi-Fi → Find Wi-Fi networks → select your 2.4 GHz network → enter its password → Connect. Scanning alone does not reconnect.
+5. Open the device IP on your home LAN, check readings and configure name, time and weather; MQTT is optional. Do not expose the HTTP service to the Internet.
+
+This version has a unique KEY, not a shared factory password. Consult the release instructions for later versions.
+
 [Round assembly PDF RU/EN](ASSEMBLY_RU_EN.pdf) · [Wiring](WIRING.svg) · [OLED guide (RU)](docs/oled/README.md) · [Sensor guide (RU)](docs/headless/README.md)
 
 [Round-only V0.1 wall mount guide](hardware/V0.1_wall_mount/README.md) · [STL and coupons](hardware/V0.1_wall_mount/STL)
