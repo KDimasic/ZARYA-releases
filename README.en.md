@@ -31,3 +31,7 @@ Indoor readings from sensors, outdoor weather from Open-Meteo (model data, not p
 - [Headless Sensor](v0.2.2-night/headless/README.md).
 
 Manual serial kits only, no OTA. Back up locally and do not erase all; existing settings not guaranteed.
+
+## Compact Waveshare CAD LAB
+
+[Fit-gauge CAD notes (RU)](hardware/Compact_Waveshare_LAB/README_RU.md) · [ZIP](hardware/Compact_Waveshare_LAB/ZARYA_Compact_Waveshare_LAB.zip). Preliminary geometry only, not a finished mount or a firmware compatibility claim. Measure real modules and validate retention before full printing.
