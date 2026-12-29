@@ -5,7 +5,7 @@
 
 AI concept illustration, not a photograph of assembled devices.
 
-**Status:** 0.2.2-night all three targets passed software tests and compilation. Device-level tests are pending. Public binaries are withheld pending verified licensing/relink package. OTA is disabled; no automatic updates.
+**Status:** 0.2.2-night all three targets passed software tests and compilation. Device-level tests are pending. Public test BINs, verified exact relink kits and corresponding third-party sources: [0.2.2-night](v0.2.2-night/README.md). OTA is disabled; no automatic updates.
 
 | Profile | Hardware | Features |
 |---|---|---|
@@ -23,3 +23,11 @@ Test a coupon first, verify load, fit and airflow. Do not mount above people or 
 ![OLED render fixtures with synthetic values](docs/oled/OLED_FRAME_FIXTURES.png)
 
 Indoor readings from sensors, outdoor weather from Open-Meteo (model data, not physical outdoor measurements). Headless pressure unavailable without BMP280. Local authenticated web dashboard and outbound-only MQTT TLS. Never expose the HTTP service to the Internet. Confirm actual module pinout, 3.3V power and I²C pull-ups. First flashing is only for a separately identified spare PCB and a manually verified COM port. No stable release or cross-profile flashing.
+
+## Download 0.2.2-night
+
+- [SSD1306 OLED standard GPIO0/1](v0.2.2-night/ssd1306/README.md), not legacy GPIO5/4.
+- [GC9A01 round](v0.2.2-night/gc9a01/README.md).
+- [Headless Sensor](v0.2.2-night/headless/README.md).
+
+Manual serial kits only, no OTA. Back up locally and do not erase all; existing settings not guaranteed.

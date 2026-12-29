@@ -1,0 +1,12 @@
+{
+  "version": "0.2.2-night",
+  "target": "ssd1306",
+  "chip": "esp32c3",
+  "channel": "manual-serial",
+  "automatic_update": false,
+  "ota": false,
+  "application_size": 1118496,
+  "application_sha256": "547682596e76817e35fe84665b8a13acd2a257cd077f2d15f4bf948e8a882da5",
+  "application_url": "https://raw.githubusercontent.com/KDimasic/ZARYA-releases/main/v0.2.2-night/ssd1306/ZARYA_0.2.2-night_ssd1306_application.bin",
+  "first_flash_zip": "ZARYA_ssd1306_FIRST_FLASH.zip"
+}

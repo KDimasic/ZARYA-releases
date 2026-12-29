@@ -1,0 +1,12 @@
+{
+  "version": "0.2.2-night",
+  "target": "headless",
+  "chip": "esp32c3",
+  "channel": "manual-serial",
+  "automatic_update": false,
+  "ota": false,
+  "application_size": 1092464,
+  "application_sha256": "2dd4eae97e499ec14b19f6a9b43655936d935b9488d5f6088ab5242a97989aa6",
+  "application_url": "https://raw.githubusercontent.com/KDimasic/ZARYA-releases/main/v0.2.2-night/headless/ZARYA_0.2.2-night_headless_application.bin",
+  "first_flash_zip": "ZARYA_headless_FIRST_FLASH.zip"
+}
