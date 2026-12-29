@@ -1,0 +1,32 @@
+lid.stl 6360 triangles 1 components bad edges 0 signed volume 12759.1 bbox [(-34.0, 34.0), (-34.0, 34.0), (0.0, 15.4)]
+shell.stl 7384 triangles 1 components bad edges 0 signed volume 30545.6 bbox [(-34.0, 34.0), (-34.0, 34.0), (0.0, 32.0)]
+retainer.stl 968 triangles 2 components bad edges 0 signed volume 178.4 bbox [(-27.3, 27.3), (-3.5, 3.5), (0.0, 2.0)]
+coupon.stl 1552 triangles 1 components bad edges 0 signed volume 4096.5 bbox [(-29.0, 29.0), (-22.0, 22.0), (0.0, 8.5)]
+check_lid
+Geometries in cache: 99
+Geometry cache size in bytes: 573400
+CGAL Polyhedrons in cache: 31
+CGAL cache size in bytes: 33898528
+Total rendering time: 0:00:12.089
+Current top level object is empty.
+check_lcd
+Geometries in cache: 55
+Geometry cache size in bytes: 367128
+CGAL Polyhedrons in cache: 18
+CGAL cache size in bytes: 16068304
+Total rendering time: 0:00:06.779
+Current top level object is empty.
+check_rear
+Geometries in cache: 55
+Geometry cache size in bytes: 315288
+CGAL Polyhedrons in cache: 20
+CGAL cache size in bytes: 15848720
+Total rendering time: 0:00:06.167
+Current top level object is empty.
+check_wire
+Geometries in cache: 83
+Geometry cache size in bytes: 998648
+CGAL Polyhedrons in cache: 22
+CGAL cache size in bytes: 21349648
+Total rendering time: 0:00:09.256
+Current top level object is empty.
