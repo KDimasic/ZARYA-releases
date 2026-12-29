@@ -42,3 +42,14 @@
 - [Sensor без дисплея](v0.2.2-night/headless/README.md).
 
 Ручная прошивка USB, комплект из четырёх файлов. Не стирайте Flash целиком; существующие настройки не гарантированы. OTA отключено.
+
+
+## Корпус OLED V0.1-night
+
+[Архив STL/SCAD и инструкция](hardware/V0.1_OLED_case/ZARYA_OLED_Case_V0.1-night.zip) · [PDF](hardware/V0.1_OLED_case/ZARYA_OLED_Assembly_RU.pdf) · [Описание](hardware/V0.1_OLED_case/README_RU.md).
+
+![CAD OLED](hardware/V0.1_OLED_case/CAD_exterior.jpg)
+
+![Внутренние модули](hardware/V0.1_OLED_case/CAD_internal.jpg)
+
+Номинальный 68×48×28 мм. Реальные CAD-модели, адаптированные по мотивам концепта; сначала измерить свой модуль и напечатать пробник. Физическая примерка не проводилась.

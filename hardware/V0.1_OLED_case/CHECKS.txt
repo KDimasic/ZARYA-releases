@@ -1,0 +1,46 @@
+front.stl: 2244 triangles, edges !=2: 0, signed volume 21070.38 mm3, bounds [-34. -24.   0.] .. [34.  24.  25.6]
+rear.stl: 1648 triangles, edges !=2: 0, signed volume 7420.66 mm3, bounds [-34. -24.   0.] .. [34. 24.  5.]
+clip.stl: 160 triangles, edges !=2: 0, signed volume 141.28 mm3, bounds [-4.5 -3.5  0. ] .. [4.5 3.5 2.4]
+stand.stl: 188 triangles, edges !=2: 0, signed volume 3359.72 mm3, bounds [ -7.5 -21.5   0. ] .. [ 7.5 21.5 11.8]
+coupon.stl: 656 triangles, edges !=2: 0, signed volume 2367.16 mm3, bounds [-19.4 -18.5   0. ] .. [19.4  18.5   4.55]
+--- test_oled
+CGAL cache size in bytes: 6353728
+Total rendering time: 0:00:01.062
+   Top level object is a 3D object:
+   Simple:         no
+   Vertices:        8
+   Halfedges:      16
+   Edges:           8
+   Halffacets:      4
+   Facets:          2
+   Volumes:         1
+WARNING: Object may not be a valid 2-manifold and may need repair!
+EXPORT-WARNING: Exported object may not be a valid 2-manifold and may need repair
+--- test_esp
+Geometries in cache: 42
+Geometry cache size in bytes: 92960
+CGAL Polyhedrons in cache: 16
+CGAL cache size in bytes: 6348064
+Total rendering time: 0:00:00.957
+Current top level object is empty.
+--- test_sensor
+Geometries in cache: 42
+Geometry cache size in bytes: 92960
+CGAL Polyhedrons in cache: 16
+CGAL cache size in bytes: 6348064
+Total rendering time: 0:00:00.954
+Current top level object is empty.
+--- test_cover
+Geometries in cache: 72
+Geometry cache size in bytes: 171536
+CGAL Polyhedrons in cache: 31
+CGAL cache size in bytes: 11077104
+Total rendering time: 0:00:01.702
+Current top level object is empty.
+--- test_wire
+Geometries in cache: 58
+Geometry cache size in bytes: 1799200
+CGAL Polyhedrons in cache: 19
+CGAL cache size in bytes: 16503856
+Total rendering time: 0:00:05.769
+Current top level object is empty.
