@@ -52,6 +52,10 @@ Admin Wi-Fi settings now show 2.4 GHz networks, signal and security. Choose SSID
 
 Manual serial kits only, no OTA. Back up locally and do not erase all; existing settings not guaranteed.
 
+## OLED case V0.2-night
+
+[Fit coupon STL](hardware/V0.2_OLED_case/coupon.stl) · [Complete CAD ZIP](hardware/V0.2_OLED_case/ZARYA_OLED_Case_V0.2-night.zip) · [Guide (RU)](hardware/V0.2_OLED_case/README_RU.md). A 26.5 × 26.5 mm pocket for a nominal 26 × 26 mm PCB; four M2 points on a nominal 22 × 22 mm pattern and a glass recess. Print the coupon first; physical fit is unverified.
+
 ## Compact Waveshare CAD LAB
 
 [Fit-gauge CAD notes (RU)](hardware/Compact_Waveshare_LAB/README_RU.md) · [ZIP](hardware/Compact_Waveshare_LAB/ZARYA_Compact_Waveshare_LAB.zip). Preliminary geometry only, not a finished mount or a firmware compatibility claim. Measure real modules and validate retention before full printing.

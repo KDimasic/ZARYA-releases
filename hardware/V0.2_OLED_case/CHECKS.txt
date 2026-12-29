@@ -1,0 +1,13 @@
+clip.stl: 160 triangles, closed, positive volume 141.28 mm3
+coupon.stl: 1080 triangles, closed, positive volume 2005.75 mm3
+  measured mesh coordinates: clear X=26.50 mm, Y=26.50 mm
+front.stl: 2684 triangles, closed, positive volume 20711.46 mm3
+  measured mesh coordinates: clear X=26.50 mm, Y=26.50 mm
+rear.stl: 1648 triangles, closed, positive volume 7420.66 mm3
+stand.stl: 188 triangles, closed, positive volume 3359.72 mm3
+test_cover: no volumetric intersection
+test_esp: no volumetric intersection
+test_glass: no volumetric intersection
+test_insertion: no volumetric intersection
+test_sensor: no volumetric intersection
+test_wire: no volumetric intersection

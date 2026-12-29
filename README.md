@@ -64,7 +64,13 @@
 Ручная прошивка USB, комплект из четырёх файлов. Не стирайте Flash целиком; существующие настройки не гарантированы. OTA отключено.
 
 
-## Корпус OLED V0.1-night
+## Корпус OLED V0.2-night
+
+[Новый пробник STL](hardware/V0.2_OLED_case/coupon.stl) · [Архив корпуса](hardware/V0.2_OLED_case/ZARYA_OLED_Case_V0.2-night.zip) · [Инструкция](hardware/V0.2_OLED_case/README_RU.md).
+
+Посадка 26,5×26,5 мм под плату 26×26, четыре номинальные точки крепления M2 22×22 мм, углубление под стекло. Перед печатью корпуса проверить пробник; физическая посадка новой версии не подтверждена.
+
+## Корпус OLED V0.1-night (архив)
 
 [Архив STL/SCAD и инструкция](hardware/V0.1_OLED_case/ZARYA_OLED_Case_V0.1-night.zip) · [PDF](hardware/V0.1_OLED_case/ZARYA_OLED_Assembly_RU.pdf) · [Описание](hardware/V0.1_OLED_case/README_RU.md).
 
