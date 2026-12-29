@@ -35,3 +35,5 @@ Manual serial kits only, no OTA. Back up locally and do not erase all; existing 
 ## Compact Waveshare CAD LAB
 
 [Fit-gauge CAD notes (RU)](hardware/Compact_Waveshare_LAB/README_RU.md) · [ZIP](hardware/Compact_Waveshare_LAB/ZARYA_Compact_Waveshare_LAB.zip). Preliminary geometry only, not a finished mount or a firmware compatibility claim. Measure real modules and validate retention before full printing.
+
+[Waveshare variant wiring and firmware status](docs/waveshare/README.md): external GC9A01 uses the current C3 build with backlight verification; the separate S3 0.2.3-night profile passed compilation but its public BIN is pending relink compliance. No physical testing yet.
