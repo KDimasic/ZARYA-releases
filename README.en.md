@@ -12,6 +12,7 @@ AI concept illustration, not a photograph of assembled devices.
 | GC9A01 | ESP32-C3, round SPI 240×240, AHT20/BMP280 | Color diorama, display schedule |
 | OLED | ESP32-C3, SSD1306 I²C 128×64, AHT20/BMP280 | Landscape/portrait, carousel, weather icons |
 | Sensor | ESP32-C3, AHT20, optional BMP280 | Headless, initial USB Serial setup |
+| Waveshare S3 | SKU26541, ESP32-S3-LCD-1.28 | Integrated GC9A01A, separate S3 image |
 
 [Round assembly PDF RU/EN](ASSEMBLY_RU_EN.pdf) · [Wiring](WIRING.svg) · [OLED guide (RU)](docs/oled/README.md) · [Sensor guide (RU)](docs/headless/README.md)
 
@@ -36,4 +37,4 @@ Manual serial kits only, no OTA. Back up locally and do not erase all; existing 
 
 [Fit-gauge CAD notes (RU)](hardware/Compact_Waveshare_LAB/README_RU.md) · [ZIP](hardware/Compact_Waveshare_LAB/ZARYA_Compact_Waveshare_LAB.zip). Preliminary geometry only, not a finished mount or a firmware compatibility claim. Measure real modules and validate retention before full printing.
 
-[Waveshare variant wiring and firmware status](docs/waveshare/README.md): external GC9A01 uses the current C3 build with backlight verification; the separate S3 0.2.3-night profile passed compilation but its public BIN is pending relink compliance. No physical testing yet.
+[Waveshare variant wiring and firmware status](docs/waveshare/README.md): external GC9A01 uses the current C3 build with backlight verification; the separate [S3 0.2.3-night profile](v0.2.3-night/waveshare-s3/README.md) is now available for manual serial testing with exact relink. No physical testing yet.

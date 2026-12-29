@@ -1,0 +1,17 @@
+{
+  "version": "0.2.3-night",
+  "target": "waveshare-s3",
+  "chip": "esp32s3",
+  "board": "Waveshare ESP32-S3-LCD-1.28 SKU26541 non-touch",
+  "flash_size": "16MB",
+  "flash_mode": "dio",
+  "flash_frequency": "80m",
+  "psram": "disabled",
+  "channel": "manual-serial",
+  "ota": false,
+  "automatic_update": false,
+  "application_size": 1071696,
+  "application_sha256": "766d776ecf1f0f5a1019b02c35a2a5ebfab46542d7ae12f46e400777d1b93095",
+  "application_url": "https://raw.githubusercontent.com/KDimasic/ZARYA-releases/main/v0.2.3-night/waveshare-s3/ZARYA_0.2.3-night_waveshare-s3_application.bin",
+  "first_flash": "ZARYA_waveshare-s3_FIRST_FLASH.zip"
+}
