@@ -5,7 +5,7 @@
 
 AI concept illustration, not a photograph of assembled devices.
 
-**Status:** 0.2.2-night all three targets passed software tests and compilation. Device-level tests are pending. Public test BINs, verified exact relink kits and corresponding third-party sources: [0.2.2-night](v0.2.2-night/README.md). OTA is disabled; no automatic updates.
+**Status:** 0.2.4-night adds Wi-Fi discovery. All four public targets passed software tests, compilation and exact relink. Device-level tests are pending. [Manual test binaries and USB kits](v0.2.4-night/README.md). OTA is disabled; no automatic updates.
 
 | Profile | Hardware | Features |
 |---|---|---|
@@ -25,11 +25,14 @@ Test a coupon first, verify load, fit and airflow. Do not mount above people or 
 
 Indoor readings from sensors, outdoor weather from Open-Meteo (model data, not physical outdoor measurements). Headless pressure unavailable without BMP280. Local authenticated web dashboard and outbound-only MQTT TLS. Never expose the HTTP service to the Internet. Confirm actual module pinout, 3.3V power and I²C pull-ups. First flashing is only for a separately identified spare PCB and a manually verified COM port. No stable release or cross-profile flashing.
 
-## Download 0.2.2-night
+## Download 0.2.4-night
 
-- [SSD1306 OLED standard GPIO0/1](v0.2.2-night/ssd1306/README.md), not legacy GPIO5/4.
-- [GC9A01 round](v0.2.2-night/gc9a01/README.md).
-- [Headless Sensor](v0.2.2-night/headless/README.md).
+- [SSD1306 OLED standard GPIO0/1](v0.2.4-night/ssd1306/README.md), not legacy GPIO5/4.
+- [GC9A01 round](v0.2.4-night/gc9a01/README.md).
+- [Headless Sensor](v0.2.4-night/headless/README.md).
+- [Waveshare S3](v0.2.4-night/waveshare-s3/README.md) non-touch SKU26541 only.
+
+Admin Wi-Fi settings now show 2.4 GHz networks, signal and security. Choose SSID or enter manually; connecting requires separate explicit submission. Earlier [0.2.2-night](v0.2.2-night/README.md) remains available.
 
 Manual serial kits only, no OTA. Back up locally and do not erase all; existing settings not guaranteed.
 
@@ -37,4 +40,4 @@ Manual serial kits only, no OTA. Back up locally and do not erase all; existing 
 
 [Fit-gauge CAD notes (RU)](hardware/Compact_Waveshare_LAB/README_RU.md) · [ZIP](hardware/Compact_Waveshare_LAB/ZARYA_Compact_Waveshare_LAB.zip). Preliminary geometry only, not a finished mount or a firmware compatibility claim. Measure real modules and validate retention before full printing.
 
-[Waveshare variant wiring and firmware status](docs/waveshare/README.md): external GC9A01 uses the current C3 build with backlight verification; the separate [S3 0.2.3-night profile](v0.2.3-night/waveshare-s3/README.md) is now available for manual serial testing with exact relink. No physical testing yet.
+[Waveshare variant wiring and firmware status](docs/waveshare/README.md): external GC9A01 uses the current C3 build with backlight verification; the separate [S3 0.2.4-night profile](v0.2.4-night/waveshare-s3/README.md) is now available for manual serial testing with exact relink. No physical testing yet.
