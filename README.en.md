@@ -5,7 +5,7 @@
 
 AI concept illustration, not a photograph of assembled devices.
 
-**Status:** 0.2.5-night adds mandatory personal commissioning, with Wi-Fi discovery retained. All four public targets passed software tests, compilation and exact relink. Device-level testing is pending. [Manual test binaries and USB kits](v0.2.5-night/README.md). OTA disabled.
+**Status:** 0.2.6-night is a diagnostic Wi-Fi/web-action build: status, persistence verification and separate logout. Software tests, real Chromium, compilation and exact relink passed; actual device fix is unverified. [Manual USB kits](v0.2.6-night/README.md). OTA disabled.
 
 | Profile | Hardware | Features |
 |---|---|---|
@@ -14,7 +14,7 @@ AI concept illustration, not a photograph of assembled devices.
 | Sensor | ESP32-C3, AHT20, optional BMP280 | Headless, initial USB Serial setup |
 | Waveshare S3 | SKU26541, ESP32-S3-LCD-1.28 | Integrated GC9A01A, separate S3 image |
 
-## First boot after flashing (0.2.5-night)
+## First boot after flashing (0.2.5–0.2.6-night)
 
 **Existing device:** use your previous web login/password and unique AP KEY; credentials are preserved with intact NVS. Do not erase Flash.
 
@@ -25,6 +25,10 @@ AI concept illustration, not a photograph of assembled devices.
 5. Check actual readings, settings and MQTT if needed. Never expose local HTTP over the Internet.
 
 Earlier [0.2.4-night](v0.2.4-night/README.md) still used individual KEY as first web password. The new policy applies to empty configuration only. New physical commissioning behavior is unverified.
+
+## Wi-Fi diagnostics (0.2.6-night)
+
+Wi-Fi shows explicit operation result, WL/SDK/reason and scan driver/core counts. Discovery retries passively on empty/error; connecting verifies new IP/SSID and persistence, retains previous profile on failure. USB Serial 115200: `wifi-diag` (no SSID/BSSID/secrets). Account list confirmation and separate lower logout. [Details](v0.2.6-night/README.md). Physical device testing required.
 
 [Round assembly PDF RU/EN](ASSEMBLY_RU_EN.pdf) · [Wiring](WIRING.svg) · [OLED guide (RU)](docs/oled/README.md) · [Sensor guide (RU)](docs/headless/README.md)
 
@@ -37,12 +41,12 @@ Test a coupon first, verify load, fit and airflow. Do not mount above people or 
 
 Indoor readings from sensors, outdoor weather from Open-Meteo (model data, not physical outdoor measurements). Headless pressure unavailable without BMP280. Local authenticated web dashboard and outbound-only MQTT TLS. Never expose the HTTP service to the Internet. Confirm actual module pinout, 3.3V power and I²C pull-ups. First flashing is only for a separately identified spare PCB and a manually verified COM port. No stable release or cross-profile flashing.
 
-## Download 0.2.5-night
+## Download 0.2.6-night
 
-- [SSD1306 OLED standard GPIO0/1](v0.2.5-night/ssd1306/README.md), not legacy GPIO5/4.
-- [GC9A01 round](v0.2.5-night/gc9a01/README.md).
-- [Headless Sensor](v0.2.5-night/headless/README.md).
-- [Waveshare S3](v0.2.5-night/waveshare-s3/README.md) non-touch SKU26541 only.
+- [SSD1306 OLED standard GPIO0/1](v0.2.6-night/ssd1306/README.md), not legacy GPIO5/4.
+- [GC9A01 round](v0.2.6-night/gc9a01/README.md).
+- [Headless Sensor](v0.2.6-night/headless/README.md).
+- [Waveshare S3](v0.2.6-night/waveshare-s3/README.md) non-touch SKU26541 only.
 
 Admin Wi-Fi settings now show 2.4 GHz networks, signal and security. Choose SSID or enter manually; connecting requires separate explicit submission. Earlier [0.2.2-night](v0.2.2-night/README.md) remains available.
 
@@ -52,4 +56,4 @@ Manual serial kits only, no OTA. Back up locally and do not erase all; existing 
 
 [Fit-gauge CAD notes (RU)](hardware/Compact_Waveshare_LAB/README_RU.md) · [ZIP](hardware/Compact_Waveshare_LAB/ZARYA_Compact_Waveshare_LAB.zip). Preliminary geometry only, not a finished mount or a firmware compatibility claim. Measure real modules and validate retention before full printing.
 
-[Waveshare variant wiring and firmware status](docs/waveshare/README.md): external GC9A01 uses the current C3 build with backlight verification; the separate [S3 0.2.5-night profile](v0.2.5-night/waveshare-s3/README.md) is now available for manual serial testing with exact relink. No physical testing yet.
+[Waveshare variant wiring and firmware status](docs/waveshare/README.md): external GC9A01 uses the current C3 build with backlight verification; the separate [S3 0.2.6-night profile](v0.2.6-night/waveshare-s3/README.md) is now available for manual serial testing with exact relink. No physical testing yet.
